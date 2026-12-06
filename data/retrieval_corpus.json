@@ -1,0 +1,75 @@
+[
+  {
+    "id": "weekly-deadline",
+    "keywords": [
+      "weekly",
+      "incident",
+      "report",
+      "reports",
+      "due",
+      "deadline",
+      "utc"
+    ],
+    "text": "Marlow handbook. Weekly incident reports are due Friday at 16:00 UTC."
+  },
+  {
+    "id": "weekly-delivery",
+    "keywords": [
+      "weekly",
+      "incident",
+      "report",
+      "reports",
+      "upload",
+      "submission"
+    ],
+    "text": "Marlow handbook. Upload weekly incident reports to the Beacon queue."
+  },
+  {
+    "id": "laptop-loan",
+    "keywords": [
+      "laptop",
+      "loan",
+      "loans",
+      "standard",
+      "calendar",
+      "days"
+    ],
+    "text": "Marlow handbook. A standard laptop loan lasts 14 calendar days."
+  },
+  {
+    "id": "after-hours",
+    "keywords": [
+      "badge",
+      "request",
+      "access",
+      "hours",
+      "after"
+    ],
+    "text": "Marlow handbook. For after-hours building access, submit a Cedar badge request."
+  },
+  {
+    "id": "meal-receipt",
+    "keywords": [
+      "meal",
+      "expense",
+      "reimburse",
+      "reimbursed",
+      "receipt",
+      "dollars"
+    ],
+    "text": "Marlow handbook. The maximum reimbursable meal expense without a receipt is $25."
+  },
+  {
+    "id": "visitor-sponsor",
+    "keywords": [
+      "visitor",
+      "requests",
+      "request",
+      "sponsor",
+      "staff",
+      "signs",
+      "unavailable"
+    ],
+    "text": "Marlow handbook. If the assigned visitor sponsor is unavailable, the site coordinator signs visitor requests."
+  }
+]

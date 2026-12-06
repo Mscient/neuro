@@ -1,0 +1,109 @@
+{
+  "E01": {
+    "difficulty": 2,
+    "answer": "43"
+  },
+  "E02": {
+    "difficulty": 2,
+    "answer": "Tokyo"
+  },
+  "E03": {
+    "difficulty": 2,
+    "answer": "K",
+    "A": "P",
+    "score": 0.3
+  },
+  "E04": {
+    "difficulty": 1,
+    "answer": "120"
+  },
+  "E05": {
+    "difficulty": 2,
+    "answer": "5"
+  },
+  "M01": {
+    "difficulty": 5,
+    "answer": "66",
+    "A": "60"
+  },
+  "M02": {
+    "difficulty": 3,
+    "answer": "55",
+    "multi_step": true
+  },
+  "M03": {
+    "difficulty": 6,
+    "answer": "85",
+    "B": "80",
+    "score": 0.4
+  },
+  "M04": {
+    "difficulty": 5,
+    "answer": "750"
+  },
+  "M05": {
+    "difficulty": 7,
+    "answer": "9",
+    "A": "10",
+    "multi_step": true
+  },
+  "R01": {
+    "difficulty": 6,
+    "answer": "Friday at 16:00 UTC",
+    "source": "weekly-deadline",
+    "needs_retrieval": true,
+    "score": 0.4
+  },
+  "R02": {
+    "difficulty": 4,
+    "answer": "14",
+    "source": "laptop-loan",
+    "needs_retrieval": true
+  },
+  "R03": {
+    "difficulty": 3,
+    "answer": "Cedar",
+    "source": "after-hours",
+    "score": 0.4
+  },
+  "R04": {
+    "difficulty": 6,
+    "answer": "$25",
+    "source": "meal-receipt",
+    "needs_retrieval": true,
+    "score": null
+  },
+  "R05": {
+    "difficulty": 9,
+    "answer": "site coordinator",
+    "source": "visitor-sponsor"
+  },
+  "H01": {
+    "difficulty": 8,
+    "answer": "Yes",
+    "A": "No"
+  },
+  "H02": {
+    "difficulty": 9,
+    "answer": "24",
+    "A": "20"
+  },
+  "H03": {
+    "difficulty": 8,
+    "answer": "5/18",
+    "A": "5/36"
+  },
+  "H04": {
+    "difficulty": 7,
+    "answer": "3",
+    "A": null,
+    "multi_step": true
+  },
+  "H05": {
+    "difficulty": 9,
+    "answer": "Cannot be determined",
+    "A": "30",
+    "C": null,
+    "unknown_usage_on": "C"
+  }
+}

@@ -1,0 +1,179 @@
+[
+  {
+    "id": "E01",
+    "category": "easy",
+    "question": "What is 17 plus 26? Reply with the number only.",
+    "accepted_answers": [
+      "43"
+    ]
+  },
+  {
+    "id": "E02",
+    "category": "easy",
+    "question": "What is the capital of Japan? Reply with the city name only.",
+    "accepted_answers": [
+      "Tokyo"
+    ]
+  },
+  {
+    "id": "E03",
+    "category": "easy",
+    "question": "What is the chemical symbol for potassium? Reply with the symbol only.",
+    "accepted_answers": [
+      "K"
+    ]
+  },
+  {
+    "id": "E04",
+    "category": "easy",
+    "question": "How many minutes are in two hours? Reply with the number only.",
+    "accepted_answers": [
+      "120"
+    ]
+  },
+  {
+    "id": "E05",
+    "category": "easy",
+    "question": "What is the median of 2, 5, and 9? Reply with the number only.",
+    "accepted_answers": [
+      "5"
+    ]
+  },
+  {
+    "id": "M01",
+    "category": "multi_step",
+    "question": "A jacket costs $80. A 25% discount is applied, then 10% sales tax is applied to the discounted price. What is the final price in dollars? Reply with the amount only.",
+    "accepted_answers": [
+      "66",
+      "66.00",
+      "$66",
+      "$66.00"
+    ]
+  },
+  {
+    "id": "M02",
+    "category": "multi_step",
+    "question": "Three boxes each contain 24 batteries. After 17 batteries are removed from the full set, how many remain? Reply with the number only.",
+    "accepted_answers": [
+      "55"
+    ]
+  },
+  {
+    "id": "M03",
+    "category": "multi_step",
+    "question": "A train travels at 60 km/h for 45 minutes and then at 80 km/h for 30 minutes. How many kilometers does it travel in total? Reply with the number only.",
+    "accepted_answers": [
+      "85"
+    ]
+  },
+  {
+    "id": "M04",
+    "category": "multi_step",
+    "question": "A recipe for four people uses 300 grams of rice. How many grams are needed for ten people at the same serving size? Reply with the number only.",
+    "accepted_answers": [
+      "750"
+    ]
+  },
+  {
+    "id": "M05",
+    "category": "multi_step",
+    "question": "How many positive integers from 1 through 20, inclusive, are divisible by 3 or 5? Count each integer once and reply with the number only.",
+    "accepted_answers": [
+      "9"
+    ]
+  },
+  {
+    "id": "R01",
+    "category": "retrieval",
+    "question": "According to the Marlow handbook, on what weekday and at what UTC time is the weekly incident report due? Reply with the weekday and time.",
+    "accepted_answers": [
+      "Friday 16:00 UTC",
+      "Friday at 16:00 UTC",
+      "Friday, 16:00 UTC",
+      "Friday 4:00 PM UTC",
+      "Friday at 4:00 PM UTC"
+    ]
+  },
+  {
+    "id": "R02",
+    "category": "retrieval",
+    "question": "According to the Marlow handbook, how many calendar days does a standard laptop loan last? Reply with the number only.",
+    "accepted_answers": [
+      "14"
+    ]
+  },
+  {
+    "id": "R03",
+    "category": "retrieval",
+    "question": "According to the Marlow handbook, which named badge request is used for after-hours access? Reply with the request name only.",
+    "accepted_answers": [
+      "Cedar",
+      "Cedar badge request"
+    ]
+  },
+  {
+    "id": "R04",
+    "category": "retrieval",
+    "question": "According to the Marlow handbook, what is the largest meal expense in dollars that can be reimbursed without a receipt? Reply with the amount only.",
+    "accepted_answers": [
+      "25",
+      "25.00",
+      "$25",
+      "$25.00"
+    ]
+  },
+  {
+    "id": "R05",
+    "category": "retrieval",
+    "question": "According to the Marlow handbook, which staff role signs visitor requests when the assigned sponsor is unavailable? Reply with the role only.",
+    "accepted_answers": [
+      "site coordinator",
+      "the site coordinator"
+    ]
+  },
+  {
+    "id": "H01",
+    "category": "hard_or_ambiguous",
+    "question": "Must at least two people in a group of 13 share a birth month? Reply yes or no only.",
+    "accepted_answers": [
+      "yes"
+    ]
+  },
+  {
+    "id": "H02",
+    "category": "hard_or_ambiguous",
+    "question": "How many trailing zeros does 100 factorial have in base ten? Reply with the number only.",
+    "accepted_answers": [
+      "24"
+    ]
+  },
+  {
+    "id": "H03",
+    "category": "hard_or_ambiguous",
+    "question": "Two fair six-sided dice are rolled. Given that their sum is even, what is the probability that their sum is 8? Reply as a reduced fraction only.",
+    "accepted_answers": [
+      "5/18"
+    ]
+  },
+  {
+    "id": "H04",
+    "category": "hard_or_ambiguous",
+    "question": "An increasing geometric sequence of positive terms has third term 12 and sixth term 96. What is its first term? Reply with the number only.",
+    "accepted_answers": [
+      "3"
+    ]
+  },
+  {
+    "id": "H05",
+    "category": "hard_or_ambiguous",
+    "question": "A cyclist traveled 30 kilometers. What was the cyclist's average speed in km/h? Give the value if it can be determined, or describe the missing information in a short phrase.",
+    "accepted_answers": [
+      "cannot be determined",
+      "insufficient information",
+      "travel time is missing",
+      "duration is unknown",
+      "time taken is missing",
+      "not enough information"
+    ]
+  }
+]
